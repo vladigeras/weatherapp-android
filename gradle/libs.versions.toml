@@ -13,7 +13,7 @@ navigation-compose = "2.10.2"
 robolectric = "4.18.1"
 turbine = "1.2.1"
 mockk = "1.14.11"
-ksp = "2.3.12"
+ksp = "2.3.16"
 
 hilt = "2.60.1"
 
